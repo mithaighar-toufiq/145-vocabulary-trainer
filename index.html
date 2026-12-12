@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#145 Vocabulary Trainer - Beginner</title><link rel="stylesheet" href="style.css"></head><body>
+<header><svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><rect x="8" y="6" width="36" height="40" rx="4" fill="#f7f3ea"/><path d="M15 6v40" stroke="#c9a227" stroke-width="4"/><text x="31" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#22223b">Aa</text><path d="M22 34h16M22 39h11" stroke="#8a8aa3" stroke-width="3" stroke-linecap="round"/></svg>
+<div><h1>#145 Vocabulary Trainer</h1><p>Beginner &middot; Learn words, quiz yourself, track progress</p></div></header>
+<main>
+<div class="tabs" id="tabs"><button data-v="words" class="on">Word list</button><button data-v="mc">Quiz: multiple choice</button><button data-v="type">Quiz: type the word</button><button data-v="add">Add a word</button></div>
+<section class="card"><strong id="progText"></strong><div class="progress" style="margin-top:8px"><div id="progBar"></div></div><p id="scoreLine"></p></section>
+
+<section id="view-words"><div class="card"><input id="search" placeholder="Search words or meanings..." aria-label="Search words">
+<div class="row"><button class="ghost" data-filter="all">All</button><button class="ghost" data-filter="known">Known</button><button class="ghost" data-filter="learning">Learning</button><button class="ghost" data-filter="new">New</button></div></div>
+<div class="grid" id="wordGrid"></div></section>
+
+<section id="view-mc" hidden><div class="card"><p>What does this word mean?</p><div class="qword" id="mcWord"></div><p id="mcExample" style="color:#4a4a63"></p>
+<div class="opts" id="mcOpts"></div><p class="msg" id="mcMsg"></p><button class="act" id="mcNext">Next question</button></div></section>
+
+<section id="view-type" hidden><div class="card"><p>Type the word that means:</p><div class="qword" id="typeMeaning" style="font-size:24px"></div><p id="typeHint"></p>
+<input id="typeInput" placeholder="Type the word..." autocomplete="off"><p class="msg" id="typeMsg"></p>
+<div class="row"><button class="act" id="typeCheck">Check</button><button class="ghost" id="typeNext">Skip / next</button></div></div></section>
+
+<section id="view-add" hidden><div class="card"><h2>Add your own word</h2>
+<label>Word<input id="newWord" maxlength="40"></label>
+<label>Meaning<input id="newMeaning" maxlength="160"></label>
+<label>Example sentence<textarea id="newExample" rows="2" maxlength="200"></textarea></label>
+<p class="msg err" id="addErr"></p><button class="act" id="addBtn">Add word</button>
+<button class="ghost" id="resetBtn">Reset all progress</button></div></section>
+</main><footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body></html>

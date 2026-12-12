@@ -1,0 +1,16 @@
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f7f3ea;color:#22223b}
+header{background:#22223b;color:#fff;padding:22px 5vw;display:flex;gap:14px;align-items:center}h1{margin:0;font-size:clamp(24px,5vw,38px)}header p{margin:4px 0;color:#c9c9e0}
+main{max-width:940px;margin:auto;padding:22px 16px 30px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tabs button{padding:11px 18px;border:2px solid #22223b;background:#fff;border-radius:999px;font-weight:700;cursor:pointer}.tabs button.on{background:#22223b;color:#fff}
+.card{background:#fff;border:1px solid #ddd6c4;border-radius:10px;padding:22px;margin-bottom:16px}
+.progress{height:14px;background:#e8e2d2;border-radius:999px;overflow:hidden}.progress div{height:100%;background:#2e7d5b;width:0;transition:width .3s}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}.word{border:1px solid #ddd6c4;border-radius:8px;padding:14px}
+.word h3{margin:0 0 4px}.word p{margin:4px 0;color:#4a4a63;font-size:14px}.tag{font-size:11px;font-weight:900;padding:3px 8px;border-radius:999px}
+.known{background:#d7e8cf}.learning{background:#f7e3ae}.new{background:#e2e2ef}
+button.act{background:#2e7d5b;color:#fff;border:0;padding:11px 18px;border-radius:8px;font-weight:700;cursor:pointer}
+button.ghost{background:#fff;color:#22223b;border:1px solid #22223b;padding:10px 16px;border-radius:8px;font-weight:700;cursor:pointer}
+.opts{display:grid;gap:10px;margin-top:14px}.opts button{text-align:left;padding:14px;border:2px solid #c9c2ab;background:#fffdf6;border-radius:8px;cursor:pointer;font:inherit}
+.opts button.right{border-color:#2e7d5b;background:#e2f2e7}.opts button.wrong{border-color:#b00020;background:#fbe7e4}
+input,textarea{width:100%;padding:11px;border:1px solid #b9b29a;border-radius:8px;font:inherit;margin:5px 0 12px}
+.msg{font-weight:700;min-height:24px}.err{color:#b00020}footer{text-align:center;padding:20px;color:#6b6b82}
+.qword{font-size:34px;font-weight:900;margin:6px 0}.row{display:flex;gap:10px;flex-wrap:wrap}
